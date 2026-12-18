@@ -1,0 +1,689 @@
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+1
+A ONE SKILLS TECH SOLUTION PVT. LTD.
+Saathi
+Business
+Product proposal & Next.js engineering
+blueprint
+A Nepal-first business operating system connecting shopkeepers, suppliers, accountants, payments and
+government compliance.
+Prepared for:
+ Founder and solo prompt engineer
+Version:
+ 1.0 | 14 December 2026
+Status:
+ Proposed scope; regulatory and provider approvals pending
+Enter once. Generate everything.
+Document the past. Simplify daily operations. Build a transparent future.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+2
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 01
+Executive summary & scope
+Saathi Business is a multi-tenant SaaS platform for Nepalese retailers, wholesalers, offices, service
+providers and small enterprises. It turns daily transactions into inventory movements, accounting entries,
+payment records and applicable tax reports without requiring shopkeepers to understand accounting
+terminology.
+Product outcomes
+Reduce duplicate entry; make billing fast; reconcile historical stock without fabricating evidence; support
+cash, credit and QR payments; produce purchase and sales registers; enable accountants to review
+records remotely.
+Release boundaries
+MVP: onboarding, legacy stock, accounting, inventory, purchases, POS, invoices, Khata, cash/bank,
+reporting and accountant review. Dynamic QR launches only after merchant/provider approval. Staff,
+website, customer wallet and supplier network follow core stability. No wallet custody, automatic tax
+filing or government certification is assumed.
+Success measures (proposed pilot targets)
+Median ordinary checkout under 30 seconds; 100% balanced posted journals; zero duplicate invoice
+numbers or duplicate payment postings; all unresolved legacy differences visible; monthly reports
+reconcile to source records. Pilot with 20-30 businesses in Jhapa and 2-3 accountants; targets are not
+proven outcomes.
+Reading guide
+02-05: business workflows and regulatory transition. 06-09: payment, identity, tax and UI. 10-14:
+architecture, data, APIs, security and quality. 15-18: roadmap, engineering prompts, rollout and
+decisions.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+3
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 02
+Business onboarding & transition
+Onboarding flow
+Create account > select new/existing business > enter legal name, registration authority, PAN/VAT
+status, fiscal year, address, branches and tax period > invite accountant > establish cutover date >
+import opening balances > review > activate permitted operations.
+Capture registration date, VAT effective date and software cutover independently. Support unregistered
+businesses for internal records, but do not enable unauthorized tax invoices. Business owner attests to
+accuracy; accountant reviews financial opening balances.
+Opening balances
+Physical count by SKU, unit, location, batch and expiry where applicable. Capture cash, bank,
+receivables, payables, assets, loans and owner equity. Import CSV with preview, validation, duplicate
+detection and rollback before posting. Opening balances use a balanced journal, not fake purchase
+transactions.
+Legacy stock categories
+Verified invoice; partial evidence; missing invoice; historical underbilling; owner contribution;
+disputed/restricted goods. Record original documents, declared quantity and cost, evidence, supplier,
+estimated purchase period and uncertainty. Unknown values remain unknown rather than invented.
+Operational continuity
+Allow normal lawful operations while legacy cases are reviewed. Block restricted goods and
+unsupported tax claims; escalate legal uncertainty. A software cutover is not an amnesty or extension of
+statutory deadlines. Keep legacy issues visible on dashboard until resolved.
+Acceptance
+An existing shop can import 500 SKUs, identify missing documents and start permitted operations
+without posting fictional purchases. Every opening balance is traceable, approved and balanced.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+4
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 03
+Historical underbilling & missing bills
+Example: actual cost Rs. 100; invoice Rs. 80
+Assume VAT-exclusive prices and illustrative 13% VAT. For 500 units, documented base is Rs. 40,000;
+declared base Rs. 50,000; unresolved difference Rs. 10,000. Invoice VAT is Rs. 5,200; theoretical
+difference Rs. 1,300 is NOT an automatic credit. At sale price Rs. 120, estimated commercial margin
+differs from documented-cost margin.
+Reconciliation workflow
+Create case > attach original invoice and payment/Khata evidence > identify supplier > request
+authentic copy or lawful correction > accountant reviews > obtain tax-office guidance where needed >
+post approved adjustment with effective period > close case. Preserve original documents and all
+decisions.
+Data and accounting treatment
+Store original invoice amount, declared actual amount, verified amount, unresolved difference, approved
+accounting valuation, tax-allowable cost and eligible VAT separately within ONE reconciled accounting
+system. No parallel hidden books. Estimated commercial margin must be labelled; statutory deductions
+and credits require applicable evidence and approval.
+Missing supplier or disputed amount
+Keep case open, record attempts to recover documents, route to accountant/IRD. Do not invent supplier
+PAN, backdate invoices, misclassify differences as freight or create fictional debit notes. Genuine freight
+and other landed costs require evidence.
+Government transition proposal
+Seek written guidance on opening stock, voluntary disclosure, supplier correction, prior returns,
+allowable costs, and possible authorized relief or installments. These are proposals, not current
+entitlements. The retailer is not presumed culpable or exempt; responsibilities depend on facts and law.
+Acceptance
+Original invoice remains immutable; unsupported VAT is not claimed; correction is linked to evidence
+and approval; all differences appear in reconciliation and required disclosures.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+5
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 04
+Inventory, suppliers & purchasing
+Catalogue and inventory
+Products/services, SKU, barcode, units and conversions, category, tax classification with effective
+dates, purchase/sale rates, reorder level, batch/expiry, branch and warehouse. Use inventory movement
+ledger; derive on-hand quantity. Select FIFO or weighted-average with accountant approval and
+consistent policy. Track legacy lots separately where needed for evidence, not to hide sales.
+Purchase workflow
+Purchase order (optional) > goods receipt > supplier invoice > quantity/price/tax match > review > post >
+supplier payment. Support cash/credit, partial receipts, returns, debit/credit adjustments, landed costs
+and invoice attachments. OCR is assistive; human confirms extracted values.
+Supplier network
+Supplier sends genuine invoice to retailer through a tenant-scoped invitation or secure reference. Buyer
+reviews and accepts; prevent duplicate imports. Goods receipt controls physical stock; invoice controls
+payable and accounting. External suppliers can send PDF or paper invoices for manual entry.
+Inventory controls
+Stock count and variance approval; transfers with dispatch/receipt; damaged/expired stock;
+negative-stock policy; audit log; cost recalculation rules; no silent edits to posted movements. Services
+bypass stock movements.
+Acceptance
+Purchase of 50 units creates exactly one payable and receipt movement; duplicate supplier invoice is
+flagged; return reverses correct quantity and accounting; branch transfer does not create revenue.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+6
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 05
+Sales, POS & automatic invoices
+Checkout workflow
+Select customer if required > scan products > apply authorized discounts > calculate taxes > reserve
+stock if needed > issue invoice at legally appropriate event > receive cash, credit or QR payment >
+print/share receipt > post inventory and accounting. Payment timing and invoice issuance must be
+independently modeled.
+Invoice types
+PAN/non-VAT bill, VAT tax invoice, authorized abbreviated invoice, quotation, proforma, payment
+receipt, delivery challan and applicable credit/debit notes. Validate prescribed fields and authorization by
+business type. Quotation and proforma never count as posted sales.
+Invoice controls
+Server-generated fiscal-year/branch series where allowed; atomic sequence allocation; immutable
+posted snapshots of item, price, tax, buyer and seller; duplicate-print label where required; no hard
+delete; authorized reversals and notes; track gaps and voids. Print A4/A5 and 58/80 mm; PDF and
+digital sharing.
+Customer and supplier Khata
+Opening balance, invoice, receipt, payment, adjustment and aging; partial settlement and allocation
+across invoices; statement export; credit limits and due dates. Cash, bank and QR clearing accounts
+reconcile independently.
+Acceptance
+Concurrent checkout never duplicates invoice numbers or oversells under configured policy. Reprint
+does not create another sale. Refund/return links to original invoice and posts compensating entries.
+Credit sale is not marked paid.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+7
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 06
+Fonepay dynamic QR & settlement
+Merchant model
+Each tenant connects its own approved merchant account; funds settle directly to its bank. Saathi acts
+as software integration provider, not custodian. Confirm multi-merchant arrangement, fees, onboarding
+and regulatory obligations with Fonepay and acquiring banks.
+Payment sequence
+Server creates PaymentIntent with immutable amount, currency NPR, merchant, invoice/order reference
+and expiry. Provider adapter requests dynamic QR using official credentials. POS displays returned QR.
+Customer pays via supported app. Backend verifies notification signature or authenticated status query
+per official specification; matches amount, currency, merchant and reference. Persist provider
+transaction ID uniquely; atomically post receipt and outbox event. UI polls or subscribes to status. Never
+trust screenshot or frontend success.
+State machine
+CREATED > QR_READY > PENDING > VERIFIED_PAID; alternatives EXPIRED, FAILED,
+CANCELLED, REVIEW_REQUIRED. Settlement tracked separately as UNSETTLED, SETTLED,
+MISMATCH. Refund state and reversal are separate records. Late success after expiry must be
+reconciled, not ignored. Retry uses idempotency keys; duplicate callbacks cannot duplicate receipts.
+Reconciliation
+Daily provider transaction and bank settlement import; match gross, fee, net, merchant and reference.
+Flag partial, excess, duplicate, late or unmatched payments. Recovery job retries incomplete postings.
+Refunds require approval and official provider capability; never assume a refund API exists.
+Integration gate
+Obtain official API docs, sandbox, signature rules, callbacks/status, merchant credentials, expiry, refund
+and settlement specs. Use a mock adapter until confirmed. No fabricated endpoints or live credentials in
+repository.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+8
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 07
+Customer identity & digital receipts
+Automatic buyer information
+Fonepay may provide payer metadata depending on its merchant API and agreements. Full payer
+name, address, phone and PAN are not guaranteed. Do not scrape banking apps or infer addresses. A
+payer may be different from the buyer; never automatically overwrite invoice recipient with payer identity.
+Saathi Customer ID
+Optional customer billing profile: name, billing address, phone/email, business name and PAN where
+applicable. Customer presents short-lived signed QR/token or enters a code; merchant sees only
+authorized fields. Confirm buyer identity before final invoice when required. No account required for
+ordinary walk-in sales.
+Fallbacks
+Manual buyer details, saved customer record with confirmation, or anonymous walk-in where legally
+permitted. If mandatory fields are missing, prompt before issuance. Payment metadata remains
+separate from invoice snapshot. Post-issuance changes use lawful correction workflow.
+Digital invoice wallet
+Opt-in delivery through customer account or secure expiring receipt link. Download invoice,
+warranty/returns references and purchase history. No exposure of other customers or business ledger.
+Separate business billing identity from Saathi health data and permissions.
+Acceptance
+A parent paying for a child's purchase does not change the buyer record. Expired customer QR cannot
+retrieve details. No address is fabricated when provider omits it. Customer can revoke future profile
+sharing without deleting legally retained invoice records.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+9
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 08
+Accounting, IRD reports & rules
+Double-entry accounting
+Chart of accounts per tenant; journal header and lines; every posted journal balances in NPR. Use
+decimal or integer minor units, never floating-point money. Sales, purchases, payments, stock cost,
+payroll and adjustments post through one accounting service inside database transactions. Example
+sale: debit cash/receivable 113; credit revenue 100 and output VAT 13; separate cost-of-goods journal.
+Purchase VAT eligibility is evaluated separately.
+Statutory reporting
+Generate Kharid Bivaran (purchase book), Bikri Bivaran (sales book), VAT worksheet, stock, TDS where
+applicable, trial balance, P
+&
+L, balance sheet, cash/bank and reconciliation. Verify current VAT Rules
+Schedules 8, 9 and 10 and invoice formats against official sources. Support monthly, quarterly,
+four-monthly, annual and custom periods; statutory filing cadence is business-specific. Opening stock is
+not fabricated current-period purchases.
+Tax engine
+Version rules by authority, source, effective date, applicability, rate, exemption, rounding, evidence and
+reviewer. Distinguish taxable, exempt and zero-rated; domestic/import/capital goods and
+eligible/noneligible input VAT. Tax period close prevents silent edits; amendments retain original version
+and reason.
+Report workflow
+Draft > validation > accountant review > approved snapshot > export > authorized filing/manual
+submission > record confirmation. PDF/XLSX/CSV and official schema only after validation. Flag
+missing PAN where required, duplicates, sequence gaps, tax mismatch, unbalanced entries and
+unresolved legacy cases. Never mark generated report as filed.
+Regulatory gate
+CA and IRD review required for current formats, historical correction, electronic billing/CBMS approval,
+rates, thresholds and deadlines. Do not hardcode assumptions as law.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+10
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 09
+User experience & application map
+Design direction
+Mobile-first responsive web app; Nepali/English; accessible contrast and keyboard navigation; large
+POS controls; NPR formatting; BS/AD date display with tested conversion; Nepal timezone
+Asia/Kathmandu. Store canonical timestamps and fiscal period boundaries. Simple mode hides jargon,
+not required controls; professional mode exposes ledgers and tax review.
+Navigation
+Dashboard; Sales/POS; Purchases; Inventory; Customers; Suppliers; Khata; Payments; Finance; Tax &
+Reports; Business Transition; Staff; Website; Settings. Accountant workspace lists authorized tenants
+and review queues. Platform admin manages subscriptions, support and system health, not unrestricted
+ledger access.
+Daily experience
+Open shop: opening cash and alerts. Receive goods: scan/import invoice and confirm receipt. Sell: scan
+items, issue bill, collect cash/QR/credit. Record expenses. Close: compare cash drawer, verified QR,
+credit sales and exceptions. Reports update automatically.
+Required screen states
+Loading, empty, error, permission denied, offline, stale data, pending payment, failed verification,
+duplicate submission, success and audit history. Use shared PageHeader, DataTable, FilterBar,
+MoneyInput, DatePicker, StatusBadge and confirmation dialog.
+Later modules
+Staff attendance, salary, advances and applicable SSF/TDS; assets/depreciation and loans; public
+website with published catalogue, custom domain and orders; supplier network; customer wallet. Never
+expose private stock cost or financial records on public pages.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+11
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 10
+Next.js technical architecture
+Proposed stack
+Next.js App Router with TypeScript (strict), React, Tailwind CSS and accessible component primitives;
+PostgreSQL + Prisma; Zod validation; Auth.js or vetted session library; Redis/BullMQ for jobs where
+needed; S3-compatible private object storage; Vitest and Playwright. Pin supported stable versions and
+lockfile at initialization. Node LTS and Docker deployment. Start modular monolith, not microservices.
+Boundaries
+Browser > Next.js pages/server components > route handlers/server actions > domain services >
+repositories/Prisma > PostgreSQL. External providers via adapters; outbox worker for retries, report
+generation and notifications. Use server-only modules for credentials. Do not perform financial writes
+directly from UI or duplicate logic across routes.
+Suggested repository
+app/(public), app/(auth), app/(business)/[businessId], app/(accountant), app/(platform), app/api/v1;
+src/modules/{identity,tenancy,inventory,purchases,sales,ledger,payments,tax,transition,reports};
+src/lib/{auth,db,validation,money,dates}; src/providers/fonepay; prisma/; tests/{unit,integration,e2e};
+docs/; workers/.
+Multi-tenancy
+Shared database with tenant_id on all business-owned rows; composite tenant-aware foreign keys and
+unique constraints. Resolve membership server-side on every operation. Consider PostgreSQL RLS as
+defense in depth with tested transaction context; never rely on URL tenant ID alone. Separate platform
+roles from tenant roles.
+Deployment
+Local Docker Compose; isolated staging and production databases, storage and secrets; CI
+lint/typecheck/test/build/migration checks; HTTPS reverse proxy; background worker; encrypted
+backups and restore drills. No production data in development.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+12
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 11
+Data model & invariants
+Core entities below are conceptual; implement Prisma schema incrementally with reviewed migrations.
+Every tenant-owned relation must preserve tenant scope.
+Domain
+Entities / important fields
+Identity
+User, Business, Membership, Role, Branch, Session, AuditEvent
+Inventory
+Product, Unit, Warehouse, StockLot, StockMovement, StockCount
+Transition
+OpeningBalance, LegacyStockCase, Evidence, SupplierRequest, ReviewDecision
+Purchases
+Supplier, PurchaseOrder, GoodsReceipt, PurchaseInvoice, PurchaseLine, Adjustment
+Sales
+Customer, Sale, SaleLine, Invoice, InvoiceSequence, CreditNote
+Finance
+Account, Journal, JournalLine, PaymentAllocation, CashSession, BankStatement
+Payments
+MerchantConnection, PaymentIntent, ProviderEvent, Payment, Settlement, Refund
+Tax
+TaxRuleVersion, TaxPeriod, ReportSnapshot, FilingReference
+Platform
+Subscription, FeatureFlag, OutboxEvent, Job, Document, ConsentGrant
+## Non-negotiable invariants
+Unique tenant + invoice series + number; unique provider + merchant + transaction ID; immutable
+posted documents; balanced journal; no cross-tenant references; no negative quantity unless approved
+policy; report snapshot includes rule version and source IDs. Use transactional locks or serializable
+retries for competing stock and sequence writes. Store document hashes and private object keys.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+13
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 12
+API contracts & transaction design
+Use /api/v1 with authenticated tenant context, validated payloads, consistent errors and pagination.
+Proposed internal endpoints (not Fonepay endpoints):
+Method / route
+Purpose
+POST /businesses
+Create business and owner membership
+POST /opening-balances
+Validate and stage opening records
+POST /legacy-cases/:id/review
+Record authorized review decision
+POST /purchases/:id/post
+Post approved purchase
+POST /sales/:id/finalize
+Issue invoice and post sale
+POST /payments/intents
+Create payment request
+GET /payments/:id
+Return authorized verified status
+POST /webhooks/fonepay
+Provider callback if supported; verify authenticity
+POST /reports/generate
+Create asynchronous report snapshot
+POST /tax-periods/:id/close
+Authorized period closing
+GET /reports/:id/export
+Authorized download
+## Write contract
+Use Idempotency-Key for retryable commands; reject key reuse with different payload. Return stable
+IDs and status. Use 400/422 validation, 401 unauthenticated, 403 unauthorized, 409 conflict and 429
+rate limit. Log correlation IDs without sensitive data.
+## Atomic posting
+Within one transaction validate tenant, permissions, period, document state and stock; allocate
+sequence; write immutable document, journal, movements and outbox. External network calls occur
+outside DB transaction; recovery reconciles provider success with local posting.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+14
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 13
+Security, privacy & operations
+Access control
+Owner, manager, cashier, inventory operator, accountant, auditor and platform admin. Define
+action-level permissions (issue invoice, refund, approve legacy, close period, export, manage staff).
+Accountant access requires explicit tenant invitation and revocation. MFA for privileged accounts;
+secure cookies, session expiry, CSRF protection and rate limiting.
+Data protection
+Encrypt transport and storage; encrypt merchant secrets with managed keys; never log credentials or
+full payment payloads unnecessarily. Private uploads with signed URLs, MIME/size validation, malware
+scanning and access checks. Minimize buyer data; consent logs and retention policy; separate health
+and billing data. Government access only through lawful authorized interfaces.
+Audit and recovery
+Append-only audit events with actor, tenant, action, timestamp, reason and before/after references. No
+hard deletion of legally retained records. Daily backups and point-in-time recovery where available;
+proposed RPO 24h or better, RTO 4h, verify by restore drills. Monitor failed jobs, callback errors,
+settlement mismatches and tenant isolation incidents.
+Offline policy
+Initial MVP online-first with local draft cart only; no offline QR success or unapproved invoice numbering.
+Later offline posting requires official billing permission, device identity, conflict policy and secure sync.
+Show connectivity state and prevent accidental duplicate submissions.
+Release gates
+No critical vulnerabilities, no cross-tenant access, successful restore drill, approved payment integration,
+accountant-reviewed reports and regulatory clearance for regulated production features.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+15
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 14
+Testing & acceptance strategy
+Unit tests
+Money rounding, discounts, tax applicability, date conversion, fiscal boundaries, journal balancing,
+inventory costing, invoice sequence and state transitions. Include exempt/zero-rated cases and tax rule
+changes.
+Integration tests (real PostgreSQL)
+Tenant isolation on every endpoint; concurrent checkout; duplicate purchase invoice; atomic rollback;
+period close; payment idempotency; invalid callback signature; amount mismatch; late success;
+settlement fee mismatch; legacy correction and report snapshots.
+End-to-end scenarios
+New shop onboarding; existing shop with missing and underbilled stock; supplier invoice import; cash
+sale; credit sale and collection; mock QR success/failure/expiry; returns; monthly purchase/sales
+exports; accountant approval; denied access across tenants; print layouts and Nepali date display.
+Golden accounting fixture
+Purchase 10 taxable units at Rs. 100 each, illustrative VAT Rs. 130; sell 2 at Rs. 150 each, output VAT
+Rs. 39. Verify stock 8, revenue 300, COGS 200 under simple cost assumption, gross profit 100, eligible
+input VAT only if supported, and all journals balanced. Reconcile report totals with source entries. Test
+historical underbilling separately without automatic additional credit.
+Definition of done
+Implementation, migrations, tests, documentation, accessibility and error states complete; npm run lint,
+typecheck, test and build pass; no secrets; screenshots for changed screens; reviewer approval before
+next phase. Never claim tests passed without execution evidence.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+16
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 15
+Delivery roadmap | foundation to MVP
+Indicative solo-engineer estimates, not commitments. External approvals may extend schedule. Each
+phase is a separate reviewed work package.
+Phase
+Deliverable / exit gate
+SB-00 / 01
+Research, requirements, compliance matrix, decision log; founder approves scope.
+SB-02 / 03
+IRD/Fonepay consultation initiated; design system and clickable screen flows approved.
+SB-04 / 05
+Repo, CI, database, tenancy, authentication, roles and onboarding; isolation tests pass.
+SB-06 / 07
+Opening balances, legacy stock and underbilling cases; accountant review flow passes.
+SB-08
+Accounting engine, chart of accounts, journals, periods; golden fixture balances.
+SB-09 / 10
+Catalogue, inventory, purchase receipts, suppliers and returns; stock tests pass.
+SB-11
+POS, invoice generator, print/PDF, cash/credit; concurrency tests pass.
+SB-12 / 13
+Mock then approved Fonepay adapter, verification and settlement; sandbox tests pass.
+SB-14 / 15
+Khata, allocations, income/expenses, cash/bank; balances reconcile.
+SB-16 / 17
+Kharid/Bikri, VAT worksheet and financial reports; CA verifies sample exports.
+SB-18 / 19
+Accountant portal and versioned regulatory engine; permissions and rules reviewed.
+Planning allowance: approximately 14-22 focused weeks for the core pilot candidate, depending on
+scope, experience and review turnaround. Regulatory consultation should start immediately in parallel.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+17
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 16
+Delivery roadmap | expansion & launch
+Keep later modules behind feature flags until the accounting core is stable.
+Phase
+Deliverable / exit gate
+SB-20
+Staff Khata, attendance, payroll and applicable statutory deductions.
+SB-21 / 22
+Customer ID and digital invoice wallet; consent and privacy tests.
+SB-23
+Supplier network and invoice exchange; duplicate and tenant tests.
+SB-24
+Public business website, catalogue and order integration.
+SB-25
+Responsive/PWA improvements; controlled offline support after review.
+SB-26
+Platform admin, subscription entitlements and support audit.
+SB-27
+Security audit, backup restore, regulatory and provider sign-offs.
+SB-28
+Pilot with local shops and accountants; collect metrics and fix issues.
+SB-29
+Production rollout with support, monitoring and rollback plan.
+SB-30
+Industry-specific extensions and nationwide expansion.
+## Release sequencing
+Pilot cash/credit operations and internal reports only where lawful; enable regulated invoices and live
+QR only when approvals and provider requirements are met. Expansion may require another 10-18
+focused weeks or more. Do not promise nationwide readiness based solely on a successful demo.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+18
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 17
+Prompt engineer execution protocol
+Repository governance
+Create AGENTS.md, docs/PRODUCT.md, docs/ARCHITECTURE.md, docs/COMPLIANCE.md,
+docs/DECISIONS.md, docs/PHASES.md and docs/TESTING.md. Maintain phase status, assumptions,
+blockers, migrations, test results and commit hashes. Use one branch per phase; small commits; never
+modify unrelated modules without approval.
+Master implementation prompt (copy into coding agent)
+You are the lead Next.js engineer for Saathi Business. Read AGENTS.md and all relevant docs before
+editing. Implement only the approved phase. Inspect existing code and tests; present a plan, affected
+files, data changes, security risks and acceptance criteria. Use strict TypeScript, tenant-scoped
+authorization, decimal money, transactional posting and immutable financial records. Never invent legal
+rules, provider APIs, historical invoices or credentials. Use mocks for unapproved integrations. Do not
+remove working functionality. Add tests and migrations, run lint/typecheck/test/build, and report exact
+results, changed files, limitations and rollback steps. Stop at the phase gate and await founder approval.
+Phase prompt template
+Phase ID / objective / approved scope / excluded scope / dependencies / screens / schema and API
+contracts / business invariants / edge cases / tests / deliverables / acceptance criteria. Ask for
+clarification only when a decision blocks safe implementation; otherwise document assumptions.
+Review loop
+Engineer proposes plan > founder approves > engineer implements > automated tests > founder visual
+review > CA/provider review where applicable > merge > update docs. Failed tests or unresolved
+compliance gates prevent release, not necessarily unrelated development.
+SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL
+19
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 18
+Pilot, decisions & external dependencies
+Pilot plan
+Recruit grocery, clothing, hardware, restaurant and wholesale businesses in Jhapa. Obtain consent and
+use anonymized metrics. Conduct stock count and onboarding, train cashiers, run daily close, compare
+monthly reports with accountant records, collect feedback weekly. Maintain support escalation and
+incident response. Do not import real financial records into unapproved environments.
+Decisions requiring founder approval
+Brand/UI; supported business types for MVP; costing policy; invoice numbering policy after legal review;
+hosting and budget; subscription model; pilot participants; whether customer identity lives in separate
+app or isolated Saathi module. Proposed stack and timelines are recommendations, not fixed
+commitments.
+External blockers
+IRD: written guidance on undocumented/underbilled stock, historical corrections, tax eligibility, current
+forms, filing frequency and electronic billing/CBMS approval. Fonepay/banks: official API, merchant
+onboarding, sandbox, payer fields, signature verification, settlement and refunds. CA: chart of accounts,
+costing, reports and tax rule validation. Legal/privacy review: data sharing, retention and payment
+integration obligations.
+Official reference starting points
+IRD: https://ird.gov.np/ (VAT Act, Rules, notices, electronic billing and taxpayer portal). Fonepay:
+https://fonepay.com/business (merchant and dynamic QR consultation). Nepal Rastra Bank:
+https://www.nrb.org.np/ (payment regulation). Nepal Law Commission: https://lawcommission.gov.np/
+(legislation). These are research entry points; current provisions and API specifications have not been
+independently verified for this proposal.
+Immediate next action
+Approve SB-00/SB-01 scope, create the repository documentation and compliance question register,
+and request official consultations. Begin implementation only after the relevant phase plan is approved.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+20
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Scope amendment | Version 1.1
+Purpose and precedence
+This approved-for-review extension preserves the original 19-page proposal and expands the core scope.
+Where the original roadmap treats orders as a website extension, this amendment supersedes it: order
+management and recurring service billing are core operational modules, independent of the public website.
+Business capability configuration
+Allow each tenant to enable retail POS, wholesale, custom orders, production, repair jobs, recurring
+services, project milestones, rentals or a combination. Use shared customers, catalogue, tax rules,
+accounting, payment and reporting services. Hide unused navigation; do not create separate databases or
+accounting engines per industry.
+Release priorities
+Core MVP: order capture, quotations, deposits, fulfillment, service contracts, recurring billing, partial
+payments, reminders and accounting integration. Advanced extensions: manufacturing BOM, capacity
+planning, rental asset scheduling, restaurant tables and hotel reservations. Industry-specific tax and legal
+requirements remain review gates.
+Examples
+Tailor: measurements, fabric, fitting and delivery. Furniture: specifications, raw materials, production and
+installation. IT agency: monthly maintenance plus one-off projects. Repair shop: device intake, diagnosis,
+approval, repair and collection. Tuition: monthly fees and student-linked payer. Equipment rental: booking,
+deposit, return and damage review.
+Design rule
+An order is not an invoice; an invoice is not a payment; a payment is not automatically earned revenue.
+Maintain separate linked records and derive their statuses independently.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+21
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Order management and fulfillment
+Order lifecycle
+Draft > Quoted > Confirmed > Scheduled > In progress > Ready > Partially fulfilled > Fulfilled > Closed.
+Allow cancellation with reason, permission and financial review. Payment status is separate: unpaid,
+partial, paid, overpaid, refunded. Order status must not be changed by an unverified payment notification.
+Order capture
+Customer, contact and billing identity, order source, product/service lines, quantities, unit prices, discounts,
+tax classification, specifications, attachments, requested and promised dates, assigned staff, delivery
+method, delivery address and notes. Save quote versions; require acceptance before confirmation where
+configured.
+Production and repair
+Create work orders and tasks with owner, deadline, priority, material requirements, progress and quality
+checks. Support customer-owned materials separately from shop inventory. Repair intake records
+condition, serial number and consent; obtain approval for additional charges. Track rework and wastage.
+Inventory and delivery
+Reserve available stock on confirmation if configured; release on cancellation. Consume materials when
+issued to production; record finished goods and cost through approved accounting rules. Fulfillment
+supports partial quantities, pickup, delivery, proof of handover and backorders. Prevent double stock
+deduction between POS, work order and invoice.
+Operational dashboard
+Today due, overdue, awaiting advance, in production, ready for pickup, awaiting customer approval and
+completed. Provide calendar, list and Kanban views, filters by staff/branch, printable job cards, and
+customer status link using an expiring scoped token.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+22
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Recurring services and monthly collections
+Service catalogue and contracts
+Define service plans with fixed or variable price, tax classification, billing frequency, service period,
+start/end dates, billing day, due date, advance or arrears billing, renewal policy and optional usage units.
+Customer contract snapshots preserve agreed prices and terms; changes take effect prospectively with
+version history.
+Billing scheduler
+Support weekly, monthly, quarterly, four-monthly, annual and custom intervals. Support BS/AD calendar
+selection with explicit end-of-month handling and Asia/Kathmandu timezone. Generate a unique billing
+occurrence per contract and period. Retries must not create duplicate invoices. Variable charges require
+usage verification; fixed charges may auto-generate after configuration and legal review.
+Contract lifecycle
+Draft > Active > Paused > Ended or Cancelled. Track renewal due, service delivery status and billing status
+separately. Support proration, plan changes, skipped periods, discounts, service suspension and
+cancellation with effective dates. Do not silently alter issued invoices.
+Collections and reminders
+Upcoming, due, overdue, partial and paid views. Send configurable reminders through approved channels
+with consent and opt-out where applicable. Generate a new dynamic QR for the outstanding amount; do
+not imply automatic bank debits without a separately authorized mandate and provider capability.
+Example
+A cleaning business charges NPR 5,000 monthly. The system creates a December billing occurrence,
+records the service period, issues the applicable invoice at the legally required time, accepts NPR 2,000
+then NPR 3,000, and marks the invoice paid only after both payments are verified. January is a separate
+occurrence.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+23
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Deposits, milestones and financial controls
+Custom order example
+Furniture order NPR 50,000 before applicable tax; agreed advance NPR 15,000, production milestone
+NPR 20,000 and final balance NPR 15,000. Track agreed amounts, due dates, completion evidence and
+allocations. The actual invoice timing and tax treatment of advances require CA/IRD review.
+Accounting invariants
+Customer advances normally remain liabilities until recognized under the approved accounting policy;
+payment allocation reduces outstanding receivables without duplicating revenue. Record applicable tax at
+the legally required tax point. Use balanced immutable journals and explicit reversals. Keep order totals,
+invoice totals, payment allocations and refunds reconcilable.
+Payment workflow
+Generate Fonepay QR for a specific payable amount and unique reference. Verify server-side status,
+merchant and amount; deduplicate callbacks. Support cash, bank transfer, QR and credit, multiple
+payments per invoice, and allocation across invoices where authorized. Refunds and forfeited deposits
+require documented policy and accounting review.
+Cancellation and disputes
+Cancel unfulfilled quantities, release reservations, assess actual work completed and refund eligibility.
+Preserve original orders and invoices. Use authorized credit/debit notes or other legally appropriate
+adjustments. Never delete posted financial history.
+Reporting
+Order backlog, delivery performance, work-in-progress, customer advances, outstanding balances,
+recurring revenue, churn, collections aging and service profitability. Kharid/Bikri Bivaran and VAT reports
+derive from applicable posted tax documents, not unfulfilled orders or payment requests.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+24
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Engineering contracts and user interface
+Data model additions
+Order, OrderLine, QuoteVersion, OrderStatusEvent, WorkOrder, WorkTask, MaterialReservation,
+MaterialIssue, Fulfillment, FulfillmentLine, ServicePlan, ServiceContract, ContractVersion,
+BillingOccurrence, Milestone, PaymentAllocation, ReminderJob and CustomerAdvance. All tenant-owned
+records carry tenantId; branch scope where applicable. Use decimal amounts, foreign keys and explicit
+state transitions.
+API and jobs
+Proposed routes: /api/orders, /api/orders/[id]/confirm, /api/orders/[id]/fulfill, /api/work-orders,
+/api/service-contracts, /api/billing-occurrences, /api/payments/allocate. Use authenticated tenant-scoped
+commands, idempotency keys, transactional outbox and durable worker jobs. Unique occurrence key:
+tenant + contract + period + charge type. Validate concurrent fulfillment and allocations under database
+transaction locks.
+Navigation
+Orders: All orders, Quotations, Calendar, Production/Jobs, Deliveries. Services: Plans, Contracts, Billing
+schedule, Collections. Finance: Advances, Milestones, Receivables, Payment reconciliation. Dashboard:
+due today, overdue orders, upcoming renewals, monthly collections and exceptions.
+Permissions
+Cashier captures orders and authorized payments; production staff see assigned job details only;
+managers approve discounts, cancellations and delivery; accountant reviews postings and tax treatment;
+owner controls contracts and access. Customer portal exposes only the customer-authorized records.
+Acceptance tests
+Duplicate scheduler execution; leap/end-of-month dates; BS conversion; partial fulfillment; concurrent
+stock reservation; advance plus final payment; late or duplicate QR callback; cancelled order refund;
+contract price change; cross-tenant denial; closed-period adjustment; report reconciliation; mobile and
+desktop usability.
+SAATHI BUSINESS | SCOPE AMENDMENT V1.1
+25
+SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM
+Roadmap amendment and approval gates
+SB-01 / SB-04 / SB-08 amendments
+Update product requirements, capability flags, schema and accounting design before coding. Define
+order/invoice/payment separation, advance liability and revenue recognition policies, fulfillment stock
+movements and tax-point rules. Do not wait until website development.
+SB-10A - Order foundation
+Implement quotations, customer orders, specifications, due dates, status history, reservation and
+cancellation. Gate: order creation and concurrent reservation tests pass; no automatic revenue on order
+confirmation.
+SB-10B - Jobs and fulfillment
+Implement work orders, tasks, partial fulfillment, materials and handover. Gate: no duplicate stock
+movement; order quantities reconcile. Advanced manufacturing remains optional.
+SB-11A - Advances and milestones
+After invoice engine, implement deposits, installment schedules, payment allocations and refunds. Gate:
+balanced journals, accurate outstanding amounts and reviewed tax treatment.
+SB-14A - Recurring service engine
+After payment and Khata foundations, implement contracts, schedule, billing occurrences, reminders and
+collections. Gate: duplicate jobs cannot duplicate invoices; period changes and partial payments tested.
+SB-16 / SB-17 / SB-24 amendments
+Extend reports to orders, advances, service receivables and applicable tax records. Public website orders
+use the same order service, never a separate accounting path. Pilot includes tailor/furniture, repair and
+monthly-service businesses.
+Open decisions and blockers
+Founder approval needed for MVP industry scope, cancellation policy, proration defaults and timeline.
+CA/IRD must verify tax points, deposits, revenue recognition and reporting. Fonepay merchant API and
+payer identity remain unverified. These additions expand effort; re-estimate after phase design. No
+automatic debit, regulatory approval or production integration is assumed.

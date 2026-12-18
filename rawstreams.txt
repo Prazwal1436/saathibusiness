@@ -1,0 +1,2915 @@
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (1) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (A ONE SKILLS TECH SOLUTION PVT. LTD.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 685.8898 cm
+Q
+q
+1 0 0 1 56 591.8898 cm
+q
+BT 1 0 0 1 0 52 Tm 47 TL /F2 42 Tf .082353 .2 .294118 rg (Saathi) Tj  T* (Business) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 521.8898 cm
+q
+BT 1 0 0 1 0 30 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Product proposal & Next.js engineering) Tj T* (blueprint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 477.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL -0.052241 Tw (A Nepal-first business operating system connecting shopkeepers, suppliers, accountants, payments and) Tj T* 0 Tw (government compliance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 434.8898 cm
+Q
+q
+1 0 0 1 56 389.8898 cm
+q
+BT 1 0 0 1 0 34.5 Tm 15 TL /F2 10.5 Tf .082353 .2 .294118 rg (Prepared for:) Tj /F1 10.5 Tf ( Founder and solo prompt engineer) Tj  T* /F2 10.5 Tf (Version:) Tj /F1 10.5 Tf ( 1.0 | 14 December 2026) Tj  T* /F2 10.5 Tf (Status:) Tj /F1 10.5 Tf ( Proposed scope; regulatory and provider approvals pending) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 336.8898 cm
+Q
+q
+1 0 0 1 56 311.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Enter once. Generate everything.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 291.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Document the past. Simplify daily operations. Build a transparent future.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (2) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Executive summary & scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 663.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Saathi Business is a multi-tenant SaaS platform for Nepalese retailers, wholesalers, offices, service) Tj T* -0.089909 Tw (providers and small enterprises. It turns daily transactions into inventory movements, accounting entries,) Tj T* 0 Tw (payment records and applicable tax reports without requiring shopkeepers to understand accounting) Tj T* (terminology.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 638.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Product outcomes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 588.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Reduce duplicate entry; make billing fast; reconcile historical stock without fabricating evidence; support) Tj T* (cash, credit and QR payments; produce purchase and sales registers; enable accountants to review) Tj T* (records remotely.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 563.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Release boundaries) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 498.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (MVP: onboarding, legacy stock, accounting, inventory, purchases, POS, invoices, Khata, cash/bank,) Tj T* (reporting and accountant review. Dynamic QR launches only after merchant/provider approval. Staff,) Tj T* (website, customer wallet and supplier network follow core stability. No wallet custody, automatic tax) Tj T* (filing or government certification is assumed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 473.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Success measures \(proposed pilot targets\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 408.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Median ordinary checkout under 30 seconds; 100% balanced posted journals; zero duplicate invoice) Tj T* (numbers or duplicate payment postings; all unresolved legacy differences visible; monthly reports) Tj T* (reconcile to source records. Pilot with 20-30 businesses in Jhapa and 2-3 accountants; targets are not) Tj T* (proven outcomes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 383.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Reading guide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 333.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (02-05: business workflows and regulatory transition. 06-09: payment, identity, tax and UI. 10-14:) Tj T* (architecture, data, APIs, security and quality. 15-18: roadmap, engineering prompts, rollout and) Tj T* (decisions.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (3) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Business onboarding & transition) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Onboarding flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 657.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Create account > select new/existing business > enter legal name, registration authority, PAN/VAT) Tj T* (status, fiscal year, address, branches and tax period > invite accountant > establish cutover date >) Tj T* (import opening balances > review > activate permitted operations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 604.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Capture registration date, VAT effective date and software cutover independently. Support unregistered) Tj T* (businesses for internal records, but do not enable unauthorized tax invoices. Business owner attests to) Tj T* (accuracy; accountant reviews financial opening balances.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 579.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Opening balances) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 514.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Physical count by SKU, unit, location, batch and expiry where applicable. Capture cash, bank,) Tj T* (receivables, payables, assets, loans and owner equity. Import CSV with preview, validation, duplicate) Tj T* (detection and rollback before posting. Opening balances use a balanced journal, not fake purchase) Tj T* (transactions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 489.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Legacy stock categories) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 439.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Verified invoice; partial evidence; missing invoice; historical underbilling; owner contribution;) Tj T* (disputed/restricted goods. Record original documents, declared quantity and cost, evidence, supplier,) Tj T* (estimated purchase period and uncertainty. Unknown values remain unknown rather than invented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 414.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Operational continuity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 364.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Allow normal lawful operations while legacy cases are reviewed. Block restricted goods and) Tj T* (unsupported tax claims; escalate legal uncertainty. A software cutover is not an amnesty or extension of) Tj T* (statutory deadlines. Keep legacy issues visible on dashboard until resolved.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 339.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 304.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (An existing shop can import 500 SKUs, identify missing documents and start permitted operations) Tj T* (without posting fictional purchases. Every opening balance is traceable, approved and balanced.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (4) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Historical underbilling & missing bills) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Example: actual cost Rs. 100; invoice Rs. 80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Assume VAT-exclusive prices and illustrative 13% VAT. For 500 units, documented base is Rs. 40,000;) Tj T* (declared base Rs. 50,000; unresolved difference Rs. 10,000. Invoice VAT is Rs. 5,200; theoretical) Tj T* (difference Rs. 1,300 is NOT an automatic credit. At sale price Rs. 120, estimated commercial margin) Tj T* (differs from documented-cost margin.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Reconciliation workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 552.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Create case > attach original invoice and payment/Khata evidence > identify supplier > request) Tj T* (authentic copy or lawful correction > accountant reviews > obtain tax-office guidance where needed >) Tj T* (post approved adjustment with effective period > close case. Preserve original documents and all) Tj T* (decisions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 527.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Data and accounting treatment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 462.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL -0.048446 Tw (Store original invoice amount, declared actual amount, verified amount, unresolved difference, approved) Tj T* 0 Tw (accounting valuation, tax-allowable cost and eligible VAT separately within ONE reconciled accounting) Tj T* (system. No parallel hidden books. Estimated commercial margin must be labelled; statutory deductions) Tj T* (and credits require applicable evidence and approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 437.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Missing supplier or disputed amount) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 387.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Keep case open, record attempts to recover documents, route to accountant/IRD. Do not invent supplier) Tj T* (PAN, backdate invoices, misclassify differences as freight or create fictional debit notes. Genuine freight) Tj T* (and other landed costs require evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 362.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Government transition proposal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 312.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Seek written guidance on opening stock, voluntary disclosure, supplier correction, prior returns,) Tj T* (allowable costs, and possible authorized relief or installments. These are proposals, not current) Tj T* (entitlements. The retailer is not presumed culpable or exempt; responsibilities depend on facts and law.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 287.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 252.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Original invoice remains immutable; unsupported VAT is not claimed; correction is linked to evidence) Tj T* (and approval; all differences appear in reconciliation and required disclosures.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (5) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 04) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Inventory, suppliers & purchasing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Catalogue and inventory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Products/services, SKU, barcode, units and conversions, category, tax classification with effective) Tj T* -0.099992 Tw (dates, purchase/sale rates, reorder level, batch/expiry, branch and warehouse. Use inventory movement) Tj T* 0 Tw (ledger; derive on-hand quantity. Select FIFO or weighted-average with accountant approval and) Tj T* (consistent policy. Track legacy lots separately where needed for evidence, not to hide sales.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Purchase workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 567.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL -0.033307 Tw (Purchase order \(optional\) > goods receipt > supplier invoice > quantity/price/tax match > review > post >) Tj T* 0 Tw (supplier payment. Support cash/credit, partial receipts, returns, debit/credit adjustments, landed costs) Tj T* (and invoice attachments. OCR is assistive; human confirms extracted values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 542.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Supplier network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 492.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Supplier sends genuine invoice to retailer through a tenant-scoped invitation or secure reference. Buyer) Tj T* (reviews and accepts; prevent duplicate imports. Goods receipt controls physical stock; invoice controls) Tj T* (payable and accounting. External suppliers can send PDF or paper invoices for manual entry.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 467.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Inventory controls) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 417.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Stock count and variance approval; transfers with dispatch/receipt; damaged/expired stock;) Tj T* (negative-stock policy; audit log; cost recalculation rules; no silent edits to posted movements. Services) Tj T* (bypass stock movements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 392.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 357.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Purchase of 50 units creates exactly one payable and receipt movement; duplicate supplier invoice is) Tj T* (flagged; return reverses correct quantity and accounting; branch transfer does not create revenue.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (6) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Sales, POS & automatic invoices) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Checkout workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Select customer if required > scan products > apply authorized discounts > calculate taxes > reserve) Tj T* (stock if needed > issue invoice at legally appropriate event > receive cash, credit or QR payment >) Tj T* (print/share receipt > post inventory and accounting. Payment timing and invoice issuance must be) Tj T* (independently modeled.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Invoice types) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 567.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (PAN/non-VAT bill, VAT tax invoice, authorized abbreviated invoice, quotation, proforma, payment) Tj T* -0.044409 Tw (receipt, delivery challan and applicable credit/debit notes. Validate prescribed fields and authorization by) Tj T* 0 Tw (business type. Quotation and proforma never count as posted sales.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 542.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Invoice controls) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 477.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Server-generated fiscal-year/branch series where allowed; atomic sequence allocation; immutable) Tj T* (posted snapshots of item, price, tax, buyer and seller; duplicate-print label where required; no hard) Tj T* (delete; authorized reversals and notes; track gaps and voids. Print A4/A5 and 58/80 mm; PDF and) Tj T* (digital sharing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 452.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Customer and supplier Khata) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 402.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Opening balance, invoice, receipt, payment, adjustment and aging; partial settlement and allocation) Tj T* (across invoices; statement export; credit limits and due dates. Cash, bank and QR clearing accounts) Tj T* (reconcile independently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 377.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 327.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Concurrent checkout never duplicates invoice numbers or oversells under configured policy. Reprint) Tj T* (does not create another sale. Refund/return links to original invoice and posts compensating entries.) Tj T* (Credit sale is not marked paid.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (7) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Fonepay dynamic QR & settlement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Merchant model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 657.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Each tenant connects its own approved merchant account; funds settle directly to its bank. Saathi acts) Tj T* (as software integration provider, not custodian. Confirm multi-merchant arrangement, fees, onboarding) Tj T* (and regulatory obligations with Fonepay and acquiring banks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 632.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Payment sequence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 537.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 79.5 Tm /F1 10.5 Tf 15 TL -0.048041 Tw (Server creates PaymentIntent with immutable amount, currency NPR, merchant, invoice/order reference) Tj T* 0 Tw (and expiry. Provider adapter requests dynamic QR using official credentials. POS displays returned QR.) Tj T* (Customer pays via supported app. Backend verifies notification signature or authenticated status query) Tj T* (per official specification; matches amount, currency, merchant and reference. Persist provider) Tj T* (transaction ID uniquely; atomically post receipt and outbox event. UI polls or subscribes to status. Never) Tj T* (trust screenshot or frontend success.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 512.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (State machine) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 447.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (CREATED > QR_READY > PENDING > VERIFIED_PAID; alternatives EXPIRED, FAILED,) Tj T* (CANCELLED, REVIEW_REQUIRED. Settlement tracked separately as UNSETTLED, SETTLED,) Tj T* (MISMATCH. Refund state and reversal are separate records. Late success after expiry must be) Tj T* (reconciled, not ignored. Retry uses idempotency keys; duplicate callbacks cannot duplicate receipts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 422.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Reconciliation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 372.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Daily provider transaction and bank settlement import; match gross, fee, net, merchant and reference.) Tj T* (Flag partial, excess, duplicate, late or unmatched payments. Recovery job retries incomplete postings.) Tj T* (Refunds require approval and official provider capability; never assume a refund API exists.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 347.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Integration gate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 297.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Obtain official API docs, sandbox, signature rules, callbacks/status, merchant credentials, expiry, refund) Tj T* (and settlement specs. Use a mock adapter until confirmed. No fabricated endpoints or live credentials in) Tj T* (repository.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (8) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Customer identity & digital receipts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Automatic buyer information) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 657.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Fonepay may provide payer metadata depending on its merchant API and agreements. Full payer) Tj T* (name, address, phone and PAN are not guaranteed. Do not scrape banking apps or infer addresses. A) Tj T* -0.118315 Tw (payer may be different from the buyer; never automatically overwrite invoice recipient with payer identity.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 56 632.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Saathi Customer ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 567.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Optional customer billing profile: name, billing address, phone/email, business name and PAN where) Tj T* (applicable. Customer presents short-lived signed QR/token or enters a code; merchant sees only) Tj T* (authorized fields. Confirm buyer identity before final invoice when required. No account required for) Tj T* (ordinary walk-in sales.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 542.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Fallbacks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 492.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Manual buyer details, saved customer record with confirmation, or anonymous walk-in where legally) Tj T* (permitted. If mandatory fields are missing, prompt before issuance. Payment metadata remains) Tj T* (separate from invoice snapshot. Post-issuance changes use lawful correction workflow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 467.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Digital invoice wallet) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 417.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Opt-in delivery through customer account or secure expiring receipt link. Download invoice,) Tj T* (warranty/returns references and purchase history. No exposure of other customers or business ledger.) Tj T* (Separate business billing identity from Saathi health data and permissions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 392.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 342.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (A parent paying for a child's purchase does not change the buyer record. Expired customer QR cannot) Tj T* (retrieve details. No address is fabricated when provider omits it. Customer can revoke future profile) Tj T* (sharing without deleting legally retained invoice records.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 542.8276 28 Tm (9) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 08) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Accounting, IRD reports & rules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Double-entry accounting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 627.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 64.5 Tm /F1 10.5 Tf 15 TL (Chart of accounts per tenant; journal header and lines; every posted journal balances in NPR. Use) Tj T* (decimal or integer minor units, never floating-point money. Sales, purchases, payments, stock cost,) Tj T* (payroll and adjustments post through one accounting service inside database transactions. Example) Tj T* (sale: debit cash/receivable 113; credit revenue 100 and output VAT 13; separate cost-of-goods journal.) Tj T* (Purchase VAT eligibility is evaluated separately.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 602.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Statutory reporting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 522.8898 cm
+q
+BT 1 0 0 1 0 64.5 Tm -0.126608 Tw 15 TL /F1 10.5 Tf .082353 .2 .294118 rg (Generate Kharid Bivaran \(purchase book\), Bikri Bivaran \(sales book\), VAT worksheet, stock, TDS where) Tj T* 0 Tw (applicable, trial balance, P) Tj (&) Tj (L, balance sheet, cash/bank and reconciliation. Verify current VAT Rules) Tj T* (Schedules 8, 9 and 10 and invoice formats against official sources. Support monthly, quarterly,) Tj T* (four-monthly, annual and custom periods; statutory filing cadence is business-specific. Opening stock is) Tj T* (not fabricated current-period purchases.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 497.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Tax engine) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 432.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Version rules by authority, source, effective date, applicability, rate, exemption, rounding, evidence and) Tj T* (reviewer. Distinguish taxable, exempt and zero-rated; domestic/import/capital goods and) Tj T* (eligible/noneligible input VAT. Tax period close prevents silent edits; amendments retain original version) Tj T* (and reason.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 407.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Report workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 342.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Draft > validation > accountant review > approved snapshot > export > authorized filing/manual) Tj T* (submission > record confirmation. PDF/XLSX/CSV and official schema only after validation. Flag) Tj T* (missing PAN where required, duplicates, sequence gaps, tax mismatch, unbalanced entries and) Tj T* (unresolved legacy cases. Never mark generated report as filed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 317.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Regulatory gate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 282.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (CA and IRD review required for current formats, historical correction, electronic billing/CBMS approval,) Tj T* (rates, thresholds and deadlines. Do not hardcode assumptions as law.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (10) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 09) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (User experience & application map) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Design direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Mobile-first responsive web app; Nepali/English; accessible contrast and keyboard navigation; large) Tj T* (POS controls; NPR formatting; BS/AD date display with tested conversion; Nepal timezone) Tj T* (Asia/Kathmandu. Store canonical timestamps and fiscal period boundaries. Simple mode hides jargon,) Tj T* (not required controls; professional mode exposes ledgers and tax review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Navigation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 552.8898 cm
+q
+BT 1 0 0 1 0 49.5 Tm 15 TL /F1 10.5 Tf .082353 .2 .294118 rg (Dashboard; Sales/POS; Purchases; Inventory; Customers; Suppliers; Khata; Payments; Finance; Tax &) Tj T* (Reports; Business Transition; Staff; Website; Settings. Accountant workspace lists authorized tenants) Tj T* (and review queues. Platform admin manages subscriptions, support and system health, not unrestricted) Tj T* (ledger access.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 527.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Daily experience) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 477.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Open shop: opening cash and alerts. Receive goods: scan/import invoice and confirm receipt. Sell: scan) Tj T* (items, issue bill, collect cash/QR/credit. Record expenses. Close: compare cash drawer, verified QR,) Tj T* (credit sales and exceptions. Reports update automatically.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 452.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Required screen states) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 402.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Loading, empty, error, permission denied, offline, stale data, pending payment, failed verification,) Tj T* (duplicate submission, success and audit history. Use shared PageHeader, DataTable, FilterBar,) Tj T* (MoneyInput, DatePicker, StatusBadge and confirmation dialog.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 377.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Later modules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 327.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Staff attendance, salary, advances and applicable SSF/TDS; assets/depreciation and loans; public) Tj T* (website with published catalogue, custom domain and orders; supplier network; customer wallet. Never) Tj T* (expose private stock cost or financial records on public pages.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (11) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (Next.js technical architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Proposed stack) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Next.js App Router with TypeScript \(strict\), React, Tailwind CSS and accessible component primitives;) Tj T* (PostgreSQL + Prisma; Zod validation; Auth.js or vetted session library; Redis/BullMQ for jobs where) Tj T* (needed; S3-compatible private object storage; Vitest and Playwright. Pin supported stable versions and) Tj T* (lockfile at initialization. Node LTS and Docker deployment. Start modular monolith, not microservices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Boundaries) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 552.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Browser > Next.js pages/server components > route handlers/server actions > domain services >) Tj T* (repositories/Prisma > PostgreSQL. External providers via adapters; outbox worker for retries, report) Tj T* (generation and notifications. Use server-only modules for credentials. Do not perform financial writes) Tj T* (directly from UI or duplicate logic across routes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 527.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Suggested repository) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 462.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (app/\(public\), app/\(auth\), app/\(business\)/[businessId], app/\(accountant\), app/\(platform\), app/api/v1;) Tj T* (src/modules/{identity,tenancy,inventory,purchases,sales,ledger,payments,tax,transition,reports};) Tj T* (src/lib/{auth,db,validation,money,dates}; src/providers/fonepay; prisma/; tests/{unit,integration,e2e};) Tj T* (docs/; workers/.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 437.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Multi-tenancy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 372.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Shared database with tenant_id on all business-owned rows; composite tenant-aware foreign keys and) Tj T* (unique constraints. Resolve membership server-side on every operation. Consider PostgreSQL RLS as) Tj T* (defense in depth with tested transaction context; never rely on URL tenant ID alone. Separate platform) Tj T* (roles from tenant roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 347.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Deployment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 297.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Local Docker Compose; isolated staging and production databases, storage and secrets; CI) Tj T* (lint/typecheck/test/build/migration checks; HTTPS reverse proxy; background worker; encrypted) Tj T* (backups and restore drills. No production data in development.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (12) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Data model & invariants) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 693.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Core entities below are conceptual; implement Prisma schema incrementally with reviewed migrations.) Tj T* (Every tenant-owned relation must preserve tenant scope.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 425.8898 cm
+q
+.862745 .921569 .929412 rg
+n 0 260 495 -26 re f*
+1 1 1 rg
+n 0 234 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 208 495 -26 re f*
+1 1 1 rg
+n 0 182 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 156 495 -26 re f*
+1 1 1 rg
+n 0 130 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 104 495 -26 re f*
+1 1 1 rg
+n 0 78 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 52 495 -26 re f*
+1 1 1 rg
+n 0 26 495 -26 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Domain) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Entities / important fields) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Identity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (User, Business, Membership, Role, Branch, Session, AuditEvent) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Inventory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Product, Unit, Warehouse, StockLot, StockMovement, StockCount) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Transition) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (OpeningBalance, LegacyStockCase, Evidence, SupplierRequest, ReviewDecision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Purchases) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Supplier, PurchaseOrder, GoodsReceipt, PurchaseInvoice, PurchaseLine, Adjustment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Sales) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Customer, Sale, SaleLine, Invoice, InvoiceSequence, CreditNote) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Finance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Account, Journal, JournalLine, PaymentAllocation, CashSession, BankStatement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Payments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (MerchantConnection, PaymentIntent, ProviderEvent, Payment, Settlement, Refund) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Tax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (TaxRuleVersion, TaxPeriod, ReportSnapshot, FilingReference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Platform) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Subscription, FeatureFlag, OutboxEvent, Job, Document, ConsentGrant) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.031373 .498039 .513725 RG
+1 w
+n 0 234 m 495 234 l S
+Q
+Q
+Q
+q
+1 0 0 1 56 400.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (## Non-negotiable invariants) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 335.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Unique tenant + invoice series + number; unique provider + merchant + transaction ID; immutable) Tj T* (posted documents; balanced journal; no cross-tenant references; no negative quantity unless approved) Tj T* (policy; report snapshot includes rule version and source IDs. Use transactional locks or serializable) Tj T* (retries for competing stock and sequence writes. Store document hashes and private object keys.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (13) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (API contracts & transaction design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 693.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Use /api/v1 with authenticated tenant context, validated payloads, consistent errors and pagination.) Tj T* (Proposed internal endpoints \(not Fonepay endpoints\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 373.8898 cm
+q
+.862745 .921569 .929412 rg
+n 0 312 495 -26 re f*
+1 1 1 rg
+n 0 286 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 260 495 -26 re f*
+1 1 1 rg
+n 0 234 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 208 495 -26 re f*
+1 1 1 rg
+n 0 182 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 156 495 -26 re f*
+1 1 1 rg
+n 0 130 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 104 495 -26 re f*
+1 1 1 rg
+n 0 78 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 52 495 -26 re f*
+1 1 1 rg
+n 0 26 495 -26 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 293 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Method / route) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 293 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /businesses) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Create business and owner membership) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /opening-balances) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Validate and stage opening records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /legacy-cases/:id/review) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Record authorized review decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /purchases/:id/post) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Post approved purchase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /sales/:id/finalize) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Issue invoice and post sale) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /payments/intents) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Create payment request) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (GET /payments/:id) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Return authorized verified status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /webhooks/fonepay) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Provider callback if supported; verify authenticity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /reports/generate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Create asynchronous report snapshot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POST /tax-periods/:id/close) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Authorized period closing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (GET /reports/:id/export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 226 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Authorized download) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.031373 .498039 .513725 RG
+1 w
+n 0 286 m 495 286 l S
+Q
+Q
+Q
+q
+1 0 0 1 56 348.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (## Write contract) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 298.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Use Idempotency-Key for retryable commands; reject key reuse with different payload. Return stable) Tj T* (IDs and status. Use 400/422 validation, 401 unauthenticated, 403 unauthorized, 409 conflict and 429) Tj T* (rate limit. Log correlation IDs without sensitive data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 273.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (## Atomic posting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 223.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Within one transaction validate tenant, permissions, period, document state and stock; allocate) Tj T* (sequence; write immutable document, journal, movements and outbox. External network calls occur) Tj T* (outside DB transaction; recovery reconciles provider success with local posting.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (14) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Security, privacy & operations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Access control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Owner, manager, cashier, inventory operator, accountant, auditor and platform admin. Define) Tj T* (action-level permissions \(issue invoice, refund, approve legacy, close period, export, manage staff\).) Tj T* (Accountant access requires explicit tenant invitation and revocation. MFA for privileged accounts;) Tj T* (secure cookies, session expiry, CSRF protection and rate limiting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Data protection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 552.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Encrypt transport and storage; encrypt merchant secrets with managed keys; never log credentials or) Tj T* (full payment payloads unnecessarily. Private uploads with signed URLs, MIME/size validation, malware) Tj T* (scanning and access checks. Minimize buyer data; consent logs and retention policy; separate health) Tj T* (and billing data. Government access only through lawful authorized interfaces.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 527.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Audit and recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 462.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Append-only audit events with actor, tenant, action, timestamp, reason and before/after references. No) Tj T* (hard deletion of legally retained records. Daily backups and point-in-time recovery where available;) Tj T* (proposed RPO 24h or better, RTO 4h, verify by restore drills. Monitor failed jobs, callback errors,) Tj T* (settlement mismatches and tenant isolation incidents.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 437.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Offline policy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 387.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL -0.032727 Tw (Initial MVP online-first with local draft cart only; no offline QR success or unapproved invoice numbering.) Tj T* 0 Tw (Later offline posting requires official billing permission, device identity, conflict policy and secure sync.) Tj T* (Show connectivity state and prevent accidental duplicate submissions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 362.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Release gates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 327.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL -0.043674 Tw (No critical vulnerabilities, no cross-tenant access, successful restore drill, approved payment integration,) Tj T* 0 Tw (accountant-reviewed reports and regulatory clearance for regulated production features.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (15) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Testing & acceptance strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Unit tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 657.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Money rounding, discounts, tax applicability, date conversion, fiscal boundaries, journal balancing,) Tj T* (inventory costing, invoice sequence and state transitions. Include exempt/zero-rated cases and tax rule) Tj T* (changes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 632.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Integration tests \(real PostgreSQL\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 582.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Tenant isolation on every endpoint; concurrent checkout; duplicate purchase invoice; atomic rollback;) Tj T* (period close; payment idempotency; invalid callback signature; amount mismatch; late success;) Tj T* (settlement fee mismatch; legacy correction and report snapshots.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 557.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (End-to-end scenarios) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 507.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (New shop onboarding; existing shop with missing and underbilled stock; supplier invoice import; cash) Tj T* (sale; credit sale and collection; mock QR success/failure/expiry; returns; monthly purchase/sales) Tj T* (exports; accountant approval; denied access across tenants; print layouts and Nepali date display.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 482.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Golden accounting fixture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 417.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Purchase 10 taxable units at Rs. 100 each, illustrative VAT Rs. 130; sell 2 at Rs. 150 each, output VAT) Tj T* (Rs. 39. Verify stock 8, revenue 300, COGS 200 under simple cost assumption, gross profit 100, eligible) Tj T* (input VAT only if supported, and all journals balanced. Reconcile report totals with source entries. Test) Tj T* (historical underbilling separately without automatic additional credit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 392.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Definition of done) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 342.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Implementation, migrations, tests, documentation, accessibility and error states complete; npm run lint,) Tj T* (typecheck, test and build pass; no secrets; screenshots for changed screens; reviewer approval before) Tj T* (next phase. Never claim tests passed without execution evidence.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (16) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (Delivery roadmap | foundation to MVP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 693.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Indicative solo-engineer estimates, not commitments. External approvals may extend schedule. Each) Tj T* (phase is a separate reviewed work package.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 373.8898 cm
+q
+.862745 .921569 .929412 rg
+n 0 312 495 -26 re f*
+1 1 1 rg
+n 0 286 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 260 495 -26 re f*
+1 1 1 rg
+n 0 234 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 208 495 -26 re f*
+1 1 1 rg
+n 0 182 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 156 495 -26 re f*
+1 1 1 rg
+n 0 130 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 104 495 -26 re f*
+1 1 1 rg
+n 0 78 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 52 495 -26 re f*
+1 1 1 rg
+n 0 26 495 -26 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 293 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Phase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 293 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Deliverable / exit gate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-00 / 01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Research, requirements, compliance matrix, decision log; founder approves scope.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-02 / 03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (IRD/Fonepay consultation initiated; design system and clickable screen flows approved.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-04 / 05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Repo, CI, database, tenancy, authentication, roles and onboarding; isolation tests pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-06 / 07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Opening balances, legacy stock and underbilling cases; accountant review flow passes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-08) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Accounting engine, chart of accounts, journals, periods; golden fixture balances.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-09 / 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Catalogue, inventory, purchase receipts, suppliers and returns; stock tests pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (POS, invoice generator, print/PDF, cash/credit; concurrency tests pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-12 / 13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Mock then approved Fonepay adapter, verification and settlement; sandbox tests pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-14 / 15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Khata, allocations, income/expenses, cash/bank; balances reconcile.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-16 / 17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Kharid/Bikri, VAT worksheet and financial reports; CA verifies sample exports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-18 / 19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Accountant portal and versioned regulatory engine; permissions and rules reviewed.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.031373 .498039 .513725 RG
+1 w
+n 0 286 m 495 286 l S
+Q
+Q
+Q
+q
+1 0 0 1 56 343.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Planning allowance: approximately 14-22 focused weeks for the core pilot candidate, depending on) Tj T* (scope, experience and review turnaround. Regulatory consultation should start immediately in parallel.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (17) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Delivery roadmap | expansion & launch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 708.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Keep later modules behind feature flags until the accounting core is stable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 414.8898 cm
+q
+.862745 .921569 .929412 rg
+n 0 286 495 -26 re f*
+1 1 1 rg
+n 0 260 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 234 495 -26 re f*
+1 1 1 rg
+n 0 208 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 182 495 -26 re f*
+1 1 1 rg
+n 0 156 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 130 495 -26 re f*
+1 1 1 rg
+n 0 104 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 78 495 -26 re f*
+1 1 1 rg
+n 0 52 495 -26 re f*
+.94902 .964706 .972549 rg
+n 0 26 495 -26 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Phase) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 267 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Deliverable / exit gate) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 241 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Staff Khata, attendance, payroll and applicable statutory deductions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-21 / 22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 215 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Customer ID and digital invoice wallet; consent and privacy tests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-23) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 189 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Supplier network and invoice exchange; duplicate and tenant tests.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 163 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Public business website, catalogue and order integration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 137 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Responsive/PWA improvements; controlled offline support after review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-26) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 111 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Platform admin, subscription entitlements and support audit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-27) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 85 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Security audit, backup restore, regulatory and provider sign-offs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 59 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Pilot with local shops and accountants; collect metrics and fix issues.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 33 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Production rollout with support, monitoring and rollback plan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SB-30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 106 7 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Industry-specific extensions and nationwide expansion.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.031373 .498039 .513725 RG
+1 w
+n 0 260 m 495 260 l S
+Q
+Q
+Q
+q
+1 0 0 1 56 389.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (## Release sequencing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 339.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Pilot cash/credit operations and internal reports only where lawful; enable regulated invoices and live) Tj T* (QR only when approvals and provider requirements are met. Expansion may require another 10-18) Tj T* (focused weeks or more. Do not promise nationwide readiness based solely on a successful demo.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (18) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (Prompt engineer execution protocol) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Repository governance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Create AGENTS.md, docs/PRODUCT.md, docs/ARCHITECTURE.md, docs/COMPLIANCE.md,) Tj T* (docs/DECISIONS.md, docs/PHASES.md and docs/TESTING.md. Maintain phase status, assumptions,) Tj T* (blockers, migrations, test results and commit hashes. Use one branch per phase; small commits; never) Tj T* (modify unrelated modules without approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Master implementation prompt \(copy into coding agent\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 507.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 94.5 Tm /F1 10.5 Tf 15 TL (You are the lead Next.js engineer for Saathi Business. Read AGENTS.md and all relevant docs before) Tj T* (editing. Implement only the approved phase. Inspect existing code and tests; present a plan, affected) Tj T* (files, data changes, security risks and acceptance criteria. Use strict TypeScript, tenant-scoped) Tj T* (authorization, decimal money, transactional posting and immutable financial records. Never invent legal) Tj T* (rules, provider APIs, historical invoices or credentials. Use mocks for unapproved integrations. Do not) Tj T* (remove working functionality. Add tests and migrations, run lint/typecheck/test/build, and report exact) Tj T* (results, changed files, limitations and rollback steps. Stop at the phase gate and await founder approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 482.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Phase prompt template) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 432.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Phase ID / objective / approved scope / excluded scope / dependencies / screens / schema and API) Tj T* (contracts / business invariants / edge cases / tests / deliverables / acceptance criteria. Ask for) Tj T* (clarification only when a decision blocks safe implementation; otherwise document assumptions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 407.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Review loop) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 357.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Engineer proposes plan > founder approves > engineer implements > automated tests > founder visual) Tj T* (review > CA/provider review where applicable > merge > update docs. Failed tests or unresolved) Tj T* (compliance gates prevent release, not necessarily unrelated development.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.862745 .921569 .929412 RG
+n 48 42 m 547.2756 42 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .396078 .458824 rg
+BT 1 0 0 1 48 28 Tm (SAATHI BUSINESS  |  INTERNAL DEVELOPMENT PROPOSAL) Tj T* ET
+BT 1 0 0 1 538.3796 28 Tm (19) Tj T* ET
+q
+1 0 0 1 56 775.8898 cm
+q
+.321569 .396078 .458824 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / 18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 763.8898 cm
+Q
+q
+1 0 0 1 56 737.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 26 TL /F2 22 Tf .082353 .2 .294118 rg (Pilot, decisions & external dependencies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 707.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Pilot plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 642.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Recruit grocery, clothing, hardware, restaurant and wholesale businesses in Jhapa. Obtain consent and) Tj T* (use anonymized metrics. Conduct stock count and onboarding, train cashiers, run daily close, compare) Tj T* (monthly reports with accountant records, collect feedback weekly. Maintain support escalation and) Tj T* (incident response. Do not import real financial records into unapproved environments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 617.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Decisions requiring founder approval) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 552.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Brand/UI; supported business types for MVP; costing policy; invoice numbering policy after legal review;) Tj T* (hosting and budget; subscription model; pilot participants; whether customer identity lives in separate) Tj T* (app or isolated Saathi module. Proposed stack and timelines are recommendations, not fixed) Tj T* (commitments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 527.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (External blockers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 447.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 64.5 Tm /F1 10.5 Tf 15 TL (IRD: written guidance on undocumented/underbilled stock, historical corrections, tax eligibility, current) Tj T* (forms, filing frequency and electronic billing/CBMS approval. Fonepay/banks: official API, merchant) Tj T* (onboarding, sandbox, payer fields, signature verification, settlement and refunds. CA: chart of accounts,) Tj T* (costing, reports and tax rule validation. Legal/privacy review: data sharing, retention and payment) Tj T* (integration obligations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 422.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Official reference starting points) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 342.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 64.5 Tm /F1 10.5 Tf 15 TL (IRD: https://ird.gov.np/ \(VAT Act, Rules, notices, electronic billing and taxpayer portal\). Fonepay:) Tj T* (https://fonepay.com/business \(merchant and dynamic QR consultation\). Nepal Rastra Bank:) Tj T* (https://www.nrb.org.np/ \(payment regulation\). Nepal Law Commission: https://lawcommission.gov.np/) Tj T* (\(legislation\). These are research entry points; current provisions and API specifications have not been) Tj T* (independently verified for this proposal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 317.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Immediate next action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 282.8898 cm
+q
+.082353 .2 .294118 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Approve SB-00/SB-01 scope, create the repository documentation and compliance question register,) Tj T* (and request official consultations. Begin implementation only after the relevant phase plan is approved.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (20) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Scope amendment | Version 1.1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Purpose and precedence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 665.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (This approved-for-review extension preserves the original 19-page proposal and expands the core scope.) Tj T* (Where the original roadmap treats orders as a website extension, this amendment supersedes it: order) Tj T* -0.015262 Tw (management and recurring service billing are core operational modules, independent of the public website.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 50 640.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Business capability configuration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 575.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Allow each tenant to enable retail POS, wholesale, custom orders, production, repair jobs, recurring) Tj T* (services, project milestones, rentals or a combination. Use shared customers, catalogue, tax rules,) Tj T* (accounting, payment and reporting services. Hide unused navigation; do not create separate databases or) Tj T* (accounting engines per industry.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 550.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Release priorities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 485.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Core MVP: order capture, quotations, deposits, fulfillment, service contracts, recurring billing, partial) Tj T* (payments, reminders and accounting integration. Advanced extensions: manufacturing BOM, capacity) Tj T* (planning, rental asset scheduling, restaurant tables and hotel reservations. Industry-specific tax and legal) Tj T* (requirements remain review gates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 460.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Examples) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 395.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Tailor: measurements, fabric, fitting and delivery. Furniture: specifications, raw materials, production and) Tj T* (installation. IT agency: monthly maintenance plus one-off projects. Repair shop: device intake, diagnosis,) Tj T* (approval, repair and collection. Tuition: monthly fees and student-linked payer. Equipment rental: booking,) Tj T* (deposit, return and damage review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 370.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Design rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 335.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (An order is not an invoice; an invoice is not a payment; a payment is not automatically earned revenue.) Tj T* (Maintain separate linked records and derive their statuses independently.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (21) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Order management and fulfillment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Order lifecycle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 665.8898 cm
+q
+BT 1 0 0 1 0 34.5 Tm 15 TL /F1 10.5 Tf .14902 .215686 .27451 rg (Draft > Quoted > Confirmed > Scheduled > In progress > Ready > Partially fulfilled > Fulfilled > Closed.) Tj T* (Allow cancellation with reason, permission and financial review. Payment status is separate: unpaid,) Tj T* (partial, paid, overpaid, refunded. Order status must not be changed by an unverified payment notification.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 640.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Order capture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 575.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL -0.014784 Tw (Customer, contact and billing identity, order source, product/service lines, quantities, unit prices, discounts,) Tj T* 0 Tw (tax classification, specifications, attachments, requested and promised dates, assigned staff, delivery) Tj T* (method, delivery address and notes. Save quote versions; require acceptance before confirmation where) Tj T* (configured.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 550.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Production and repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 500.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Create work orders and tasks with owner, deadline, priority, material requirements, progress and quality) Tj T* (checks. Support customer-owned materials separately from shop inventory. Repair intake records) Tj T* (condition, serial number and consent; obtain approval for additional charges. Track rework and wastage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 475.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Inventory and delivery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 410.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Reserve available stock on confirmation if configured; release on cancellation. Consume materials when) Tj T* (issued to production; record finished goods and cost through approved accounting rules. Fulfillment) Tj T* (supports partial quantities, pickup, delivery, proof of handover and backorders. Prevent double stock) Tj T* (deduction between POS, work order and invoice.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 385.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Operational dashboard) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 335.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Today due, overdue, awaiting advance, in production, ready for pickup, awaiting customer approval and) Tj T* (completed. Provide calendar, list and Kanban views, filters by staff/branch, printable job cards, and) Tj T* (customer status link using an expiring scoped token.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (22) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Recurring services and monthly collections) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Service catalogue and contracts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 650.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Define service plans with fixed or variable price, tax classification, billing frequency, service period,) Tj T* (start/end dates, billing day, due date, advance or arrears billing, renewal policy and optional usage units.) Tj T* (Customer contract snapshots preserve agreed prices and terms; changes take effect prospectively with) Tj T* (version history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 625.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Billing scheduler) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 560.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Support weekly, monthly, quarterly, four-monthly, annual and custom intervals. Support BS/AD calendar) Tj T* (selection with explicit end-of-month handling and Asia/Kathmandu timezone. Generate a unique billing) Tj T* (occurrence per contract and period. Retries must not create duplicate invoices. Variable charges require) Tj T* (usage verification; fixed charges may auto-generate after configuration and legal review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 535.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Contract lifecycle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 485.8898 cm
+q
+BT 1 0 0 1 0 34.5 Tm -0.131495 Tw 15 TL /F1 10.5 Tf .14902 .215686 .27451 rg (Draft > Active > Paused > Ended or Cancelled. Track renewal due, service delivery status and billing status) Tj T* 0 Tw (separately. Support proration, plan changes, skipped periods, discounts, service suspension and) Tj T* (cancellation with effective dates. Do not silently alter issued invoices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 460.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Collections and reminders) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 410.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Upcoming, due, overdue, partial and paid views. Send configurable reminders through approved channels) Tj T* (with consent and opt-out where applicable. Generate a new dynamic QR for the outstanding amount; do) Tj T* (not imply automatic bank debits without a separately authorized mandate and provider capability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 385.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 320.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (A cleaning business charges NPR 5,000 monthly. The system creates a December billing occurrence,) Tj T* (records the service period, issues the applicable invoice at the legally required time, accepts NPR 2,000) Tj T* (then NPR 3,000, and marks the invoice paid only after both payments are verified. January is a separate) Tj T* (occurrence.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (23) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Deposits, milestones and financial controls) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Custom order example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 665.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Furniture order NPR 50,000 before applicable tax; agreed advance NPR 15,000, production milestone) Tj T* (NPR 20,000 and final balance NPR 15,000. Track agreed amounts, due dates, completion evidence and) Tj T* (allocations. The actual invoice timing and tax treatment of advances require CA/IRD review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 640.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Accounting invariants) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 575.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Customer advances normally remain liabilities until recognized under the approved accounting policy;) Tj T* (payment allocation reduces outstanding receivables without duplicating revenue. Record applicable tax at) Tj T* (the legally required tax point. Use balanced immutable journals and explicit reversals. Keep order totals,) Tj T* (invoice totals, payment allocations and refunds reconcilable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 550.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Payment workflow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 485.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Generate Fonepay QR for a specific payable amount and unique reference. Verify server-side status,) Tj T* (merchant and amount; deduplicate callbacks. Support cash, bank transfer, QR and credit, multiple) Tj T* (payments per invoice, and allocation across invoices where authorized. Refunds and forfeited deposits) Tj T* (require documented policy and accounting review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 460.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Cancellation and disputes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 410.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Cancel unfulfilled quantities, release reservations, assess actual work completed and refund eligibility.) Tj T* (Preserve original orders and invoices. Use authorized credit/debit notes or other legally appropriate) Tj T* (adjustments. Never delete posted financial history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 385.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Reporting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 335.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Order backlog, delivery performance, work-in-progress, customer advances, outstanding balances,) Tj T* (recurring revenue, churn, collections aging and service profitability. Kharid/Bikri Bivaran and VAT reports) Tj T* (derive from applicable posted tax documents, not unfulfilled orders or payment requests.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (24) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Engineering contracts and user interface) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Data model additions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 635.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 64.5 Tm /F1 10.5 Tf 15 TL (Order, OrderLine, QuoteVersion, OrderStatusEvent, WorkOrder, WorkTask, MaterialReservation,) Tj T* (MaterialIssue, Fulfillment, FulfillmentLine, ServicePlan, ServiceContract, ContractVersion,) Tj T* (BillingOccurrence, Milestone, PaymentAllocation, ReminderJob and CustomerAdvance. All tenant-owned) Tj T* (records carry tenantId; branch scope where applicable. Use decimal amounts, foreign keys and explicit) Tj T* (state transitions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 610.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (API and jobs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 530.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 64.5 Tm /F1 10.5 Tf 15 TL (Proposed routes: /api/orders, /api/orders/[id]/confirm, /api/orders/[id]/fulfill, /api/work-orders,) Tj T* (/api/service-contracts, /api/billing-occurrences, /api/payments/allocate. Use authenticated tenant-scoped) Tj T* (commands, idempotency keys, transactional outbox and durable worker jobs. Unique occurrence key:) Tj T* (tenant + contract + period + charge type. Validate concurrent fulfillment and allocations under database) Tj T* (transaction locks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 505.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Navigation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 455.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Orders: All orders, Quotations, Calendar, Production/Jobs, Deliveries. Services: Plans, Contracts, Billing) Tj T* (schedule, Collections. Finance: Advances, Milestones, Receivables, Payment reconciliation. Dashboard:) Tj T* (due today, overdue orders, upcoming renewals, monthly collections and exceptions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 430.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Permissions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 380.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Cashier captures orders and authorized payments; production staff see assigned job details only;) Tj T* (managers approve discounts, cancellations and delivery; accountant reviews postings and tax treatment;) Tj T* (owner controls contracts and access. Customer portal exposes only the customer-authorized records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 355.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Acceptance tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 290.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Duplicate scheduler execution; leap/end-of-month dates; BS conversion; partial fulfillment; concurrent) Tj T* (stock reservation; advance plus final payment; late or duplicate QR callback; cancelled order refund;) Tj T* (contract price change; cross-tenant denial; closed-period adjustment; report reconciliation; mobile and) Tj T* (desktop usability.) Tj T* ET
+Q
+Q
+ 
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.031373 .498039 .513725 RG
+n 44 48 m 551 48 l S
+BT /F1 8 Tf 9.6 TL ET
+.321569 .380392 .419608 rg
+BT 1 0 0 1 44 34 Tm (SAATHI BUSINESS | SCOPE AMENDMENT V1.1) Tj T* ET
+BT 1 0 0 1 542.104 34 Tm (25) Tj T* ET
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 44 805 Tm (SAATHI BUSINESS / DEVELOPMENT BLUEPRINT / ADDENDUM) Tj T* ET
+q
+1 0 0 1 50 747.8898 cm
+q
+.031373 .498039 .513725 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Roadmap amendment and approval gates) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 715.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-01 / SB-04 / SB-08 amendments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 665.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Update product requirements, capability flags, schema and accounting design before coding. Define) Tj T* (order/invoice/payment separation, advance liability and revenue recognition policies, fulfillment stock) Tj T* (movements and tax-point rules. Do not wait until website development.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 640.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-10A - Order foundation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 590.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Implement quotations, customer orders, specifications, due dates, status history, reservation and) Tj T* (cancellation. Gate: order creation and concurrent reservation tests pass; no automatic revenue on order) Tj T* (confirmation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 565.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-10B - Jobs and fulfillment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 530.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Implement work orders, tasks, partial fulfillment, materials and handover. Gate: no duplicate stock) Tj T* (movement; order quantities reconcile. Advanced manufacturing remains optional.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 505.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-11A - Advances and milestones) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 470.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (After invoice engine, implement deposits, installment schedules, payment allocations and refunds. Gate:) Tj T* (balanced journals, accurate outstanding amounts and reviewed tax treatment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 445.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-14A - Recurring service engine) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 410.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (After payment and Khata foundations, implement contracts, schedule, billing occurrences, reminders and) Tj T* (collections. Gate: duplicate jobs cannot duplicate invoices; period changes and partial payments tested.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 385.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (SB-16 / SB-17 / SB-24 amendments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 335.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Extend reports to orders, advances, service receivables and applicable tax records. Public website orders) Tj T* (use the same order service, never a separate accounting path. Pilot includes tailor/furniture, repair and) Tj T* (monthly-service businesses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 310.8898 cm
+q
+.090196 .215686 .278431 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Open decisions and blockers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 245.8898 cm
+q
+.14902 .215686 .27451 rg
+BT 1 0 0 1 0 49.5 Tm /F1 10.5 Tf 15 TL (Founder approval needed for MVP industry scope, cancellation policy, proration defaults and timeline.) Tj T* (CA/IRD must verify tax points, deposits, revenue recognition and reporting. Fonepay merchant API and) Tj T* (payer identity remain unverified. These additions expand effort; re-estimate after phase design. No) Tj T* (automatic debit, regulatory approval or production integration is assumed.) Tj T* ET
+Q
+Q
+ 
