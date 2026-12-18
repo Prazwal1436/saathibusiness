@@ -26,6 +26,8 @@ import {
 function refresh(businessId: string) {
   revalidatePath(`/business/${businessId}`);
   revalidatePath(`/business/${businessId}/inventory`);
+  revalidatePath(`/business/${businessId}/sales/new`);
+  revalidatePath(`/business/${businessId}/purchases/new`);
 }
 
 async function uniqueSku(businessId: string, base: string): Promise<string> {

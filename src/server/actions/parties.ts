@@ -25,6 +25,8 @@ function refresh(businessId: string) {
   revalidatePath(`/business/${businessId}`);
   revalidatePath(`/business/${businessId}/parties`);
   revalidatePath(`/business/${businessId}/payments`);
+  revalidatePath(`/business/${businessId}/sales/new`);
+  revalidatePath(`/business/${businessId}/purchases/new`);
 }
 
 function parseRoles(formData: FormData): PartyRole[] {

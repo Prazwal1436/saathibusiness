@@ -80,9 +80,9 @@ administration all write to `audit_events`.
 
 ## Deployment and monitoring
 
-- `Dockerfile` and `docker-compose.yml` provide MongoDB (single-node replica
-  set for transactions), Redis (reserved for future BullMQ workers) and the app.
-- `/api/health` pings MongoDB for liveness/readiness.
+- Deployment runs on a shared Ubuntu VPS under PM2
+  (`ecosystem.config.cjs`), with Nginx terminating TLS and MongoDB kept as an
+  external replica set. `/api/health` is used for monitoring.
 
 ## Testing
 

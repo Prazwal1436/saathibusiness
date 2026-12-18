@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { connection } from "next/server";
 import { collections } from "@/lib/collections";
 import { formatDate } from "@/lib/format";
 import { formatPaisa } from "@/lib/money";
@@ -20,6 +21,7 @@ export default function JobsPage() {
 }
 
 async function Jobs() {
+  await connection();
   const { jobPosts } = await collections();
   const now = new Date();
   const posts = await jobPosts

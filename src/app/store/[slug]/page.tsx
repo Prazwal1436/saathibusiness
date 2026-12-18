@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
+import { connection } from "next/server";
 import { ActionForm } from "@/components/admin/ActionForm";
 import { collections } from "@/lib/collections";
 import { formatPaisa } from "@/lib/money";
@@ -31,6 +32,7 @@ export default function StorePage({
 }
 
 async function Store({ params }: { params: Promise<{ slug: string }> }) {
+  await connection();
   const { slug } = await params;
   const resolved = await resolveWebsite({ slug });
   if (!resolved) notFound();

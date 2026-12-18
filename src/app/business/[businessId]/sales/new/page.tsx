@@ -9,6 +9,8 @@ import { PaymentSplitEditor } from "@/components/business/PaymentSplitEditor";
 import { collections } from "@/lib/collections";
 import { formatPaisa } from "@/lib/money";
 import { requireBusinessAccess } from "@/server/auth";
+import { createProductAction } from "@/server/actions/inventory";
+import { createPartyAction } from "@/server/actions/parties";
 import { createSaleAction } from "@/server/actions/sales";
 
 export default function NewSalePage({
@@ -75,6 +77,44 @@ async function NewSale({ params }: { params: Promise<{ businessId: string }> }) 
 
       <div className="grid gap-4 xl:grid-cols-[1.45fr_0.55fr]">
         <SectionCard title="Checkout" description="Stock is validated on the server before the invoice is posted.">
+          <div className="mb-3 grid gap-2 sm:grid-cols-2">
+            <details className="rounded-xl border border-line bg-sand-50 px-3 py-2">
+              <summary className="text-[10.5px] font-extrabold text-brand-700">
+                + New product (not in the list?)
+              </summary>
+              <div className="mt-2">
+                <ActionForm action={createProductAction} submitLabel="Add product" pendingLabel="Saving…" className="space-y-2">
+                  <input type="hidden" name="businessId" value={businessId} />
+                  <input type="hidden" name="kind" value="product" />
+                  <input name="name" required placeholder="Product name" className={inputClass} />
+                  <div className="grid grid-cols-2 gap-2">
+                    <input name="salePrice" type="number" min="0" step="0.01" placeholder="Sale price" className={inputClass} />
+                    <input name="purchasePrice" type="number" min="0" step="0.01" placeholder="Cost price" className={inputClass} />
+                    <input name="unit" placeholder="Unit (pcs)" className={inputClass} />
+                    <input name="taxRate" type="number" min="0" max="100" step="0.01" defaultValue="13" aria-label="Tax rate %" className={inputClass} />
+                  </div>
+                </ActionForm>
+              </div>
+            </details>
+
+            <details className="rounded-xl border border-line bg-sand-50 px-3 py-2">
+              <summary className="text-[10.5px] font-extrabold text-brand-700">
+                + New customer
+              </summary>
+              <div className="mt-2">
+                <ActionForm action={createPartyAction} submitLabel="Add customer" pendingLabel="Saving…" className="space-y-2">
+                  <input type="hidden" name="businessId" value={businessId} />
+                  <input type="hidden" name="partyType" value="customer" />
+                  <input name="name" required placeholder="Customer name" className={inputClass} />
+                  <div className="grid grid-cols-2 gap-2">
+                    <input name="phone" placeholder="Phone" className={inputClass} />
+                    <input name="pan" placeholder="PAN (optional)" className={inputClass} />
+                  </div>
+                </ActionForm>
+              </div>
+            </details>
+          </div>
+
           <ActionForm action={createSaleAction} submitLabel="Post sale & open invoice" pendingLabel="Posting…">
             <input type="hidden" name="businessId" value={businessId} />
             <div className="grid gap-2.5 sm:grid-cols-3">
@@ -144,28 +184,52 @@ async function NewSale({ params }: { params: Promise<{ businessId: string }> }) 
           </ActionForm>
         </SectionCard>
 
-        <SectionCard title="What posting does">
-          <ul className="space-y-2.5 text-[10.5px] leading-relaxed text-ink-500">
-            {[
-              "Allocates the next invoice number atomically (no duplicates under concurrent checkout).",
-              "Moves stock out at weighted-average cost and posts a separate cost-of-goods journal.",
-              "Debits cash/bank/receivable and credits sales revenue plus output VAT.",
-              "Adds any unpaid balance to the customer's Khata.",
-              "Keeps the invoice snapshot immutable; corrections use a void + reversing entry.",
-            ].map((item) => (
-              <li key={item} className="flex items-start gap-2">
-                <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600">
-                  <Icon name="check" size={9} />
-                </span>
-                {item}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-4 rounded-xl bg-sand-50 px-3 py-2.5 text-[9.5px] leading-relaxed text-ink-400">
-            Live Fonepay QR verification is gated on official provider approval. The QR option records
-            the method and reconciles like any other payment until that integration lands.
-          </div>
-        </SectionCard>
+        <div className="space-y-4">
+          <SectionCard title="Bill in 4 steps">
+            <ol className="space-y-2 text-[10.5px] leading-relaxed text-ink-600">
+              {[
+                "Choose the customer, or keep it as a walk-in sale.",
+                "Scan a barcode or pick items, then set the quantity.",
+                "Enter the payment: one method or split across several.",
+                "Post the sale and open the invoice for print or QR.",
+              ].map((step, index) => (
+                <li key={step} className="flex items-start gap-2">
+                  <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-ink-950 text-[8px] font-extrabold text-white">
+                    {index + 1}
+                  </span>
+                  {step}
+                </li>
+              ))}
+            </ol>
+            <p className="mt-3 rounded-xl bg-brand-50 px-3 py-2 text-[9.5px] leading-relaxed text-brand-800">
+              Missing an item or a customer? Use “+ New product” or “+ New customer”
+              at the top of the checkout. You never have to leave this page.
+            </p>
+          </SectionCard>
+
+          <SectionCard title="What posting does">
+            <ul className="space-y-2.5 text-[10.5px] leading-relaxed text-ink-500">
+              {[
+                "Allocates the next invoice number atomically (no duplicates under concurrent checkout).",
+                "Moves stock out at weighted-average cost and posts a separate cost-of-goods journal.",
+                "Debits cash/bank/receivable and credits sales revenue plus output VAT.",
+                "Adds any unpaid balance to the customer's Khata.",
+                "Keeps the invoice snapshot immutable; corrections use a void + reversing entry.",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600">
+                    <Icon name="check" size={9} />
+                  </span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-4 rounded-xl bg-sand-50 px-3 py-2.5 text-[9.5px] leading-relaxed text-ink-400">
+              Live Fonepay QR verification is gated on official provider approval. The QR option records
+              the method and reconciles like any other payment until that integration lands.
+            </div>
+          </SectionCard>
+        </div>
       </div>
     </div>
   );

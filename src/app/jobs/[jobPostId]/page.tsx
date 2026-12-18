@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { connection } from "next/server";
 import { ActionForm } from "@/components/admin/ActionForm";
 import { collections } from "@/lib/collections";
 import { formatDate } from "@/lib/format";
@@ -30,6 +31,7 @@ const inputClass =
   "h-10 w-full rounded-xl border border-line bg-white px-3 text-[12px] font-medium text-ink-950 placeholder:text-ink-300 focus:border-brand-400 focus:outline-none";
 
 async function Job({ params }: { params: Promise<{ jobPostId: string }> }) {
+  await connection();
   const { jobPostId } = await params;
   const { jobPosts } = await collections();
   const post = await jobPosts.findOne({ _id: jobPostId, status: "open" });

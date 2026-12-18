@@ -41,3 +41,6 @@ atlas-credentials.env
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# pm2 / deploy logs
+/logs

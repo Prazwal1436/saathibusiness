@@ -38,8 +38,16 @@ the data store; every business's data is scoped by server-side membership checks
 
 - `npm run verify` runs lint, TypeScript, unit tests and a production build in
   one gate. It must pass before release.
-- Containers: `docker compose up --build` starts MongoDB as a single-node
-  replica set, Redis and the app on `http://localhost:3000`.
+- Hosting is a plain **Ubuntu VPS with PM2**. Each project on the VPS has its own
+  PM2 app name and port; this app uses `saathi-business` and port 3007 by default
+  (`ecosystem.config.cjs`). Change the port there if 3007 is taken.
+- First deploy: `npm ci && npm run verify`, then
+  `pm2 start ecosystem.config.cjs && pm2 save && pm2 startup`.
+- Later deploys: `./scripts/deploy.sh` (pull, install, verify, reload, save).
+- Nginx (or another reverse proxy) forwards the domain to the PM2 port and
+  terminates TLS.
+- MongoDB is external (Atlas or a local replica set); the app does not need
+  Redis today.
 - Health probe: `GET /api/health` (200 when MongoDB answers, 503 otherwise).
 - Backups: `MONGODB_URI=... ./scripts/backup.sh`, then prove a restore with
   `RESTORE_MONGODB_URI=... ./scripts/restore-test.sh backups/<file>.archive.gz`.

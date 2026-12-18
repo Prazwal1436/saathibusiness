@@ -1,5 +1,6 @@
 import "server-only";
 
+import { io } from "next/cache";
 import { redirect } from "next/navigation";
 import { notFound } from "next/navigation";
 import { cache } from "react";
@@ -14,6 +15,11 @@ import type {
 import { getSessionUser, type SessionUser } from "./session";
 
 export async function requireUser(nextPath = "/business"): Promise<SessionUser> {
+  // Auth reads request data (the session cookie) and the current time (session
+  // expiry), so it must run at request time. `io()` suspends prerendering and
+  // resolves immediately for real requests, which keeps everything below it
+  // (session lookup, dashboard queries, ...) out of the static shell.
+  await io();
   const user = await getSessionUser();
   if (!user) {
     redirect(`/login?next=${encodeURIComponent(nextPath)}`);

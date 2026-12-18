@@ -7,6 +7,7 @@ import { SectionCard } from "@/components/admin/Ui";
 import { LineEditor, type ProductOption } from "@/components/business/LineEditor";
 import { collections } from "@/lib/collections";
 import { requireBusinessAccess } from "@/server/auth";
+import { createPartyAction } from "@/server/actions/parties";
 import { createPurchaseAction } from "@/server/actions/purchases";
 
 export default function NewPurchasePage({
@@ -73,6 +74,23 @@ async function NewPurchase({ params }: { params: Promise<{ businessId: string }>
 
       <div className="grid gap-4 xl:grid-cols-[1.4fr_0.6fr]">
         <SectionCard title="Bill details" description="Prices are VAT-exclusive; tax is added per line.">
+          <details className="mb-3 rounded-xl border border-line bg-sand-50 px-3 py-2">
+            <summary className="text-[10.5px] font-extrabold text-brand-700">
+              + New supplier (not in the list?)
+            </summary>
+            <div className="mt-2">
+              <ActionForm action={createPartyAction} submitLabel="Add supplier" pendingLabel="Saving…" className="space-y-2">
+                <input type="hidden" name="businessId" value={businessId} />
+                <input type="hidden" name="partyType" value="supplier" />
+                <input name="name" required placeholder="Supplier / shop name" className={inputClass} />
+                <div className="grid grid-cols-2 gap-2">
+                  <input name="phone" placeholder="Phone" className={inputClass} />
+                  <input name="pan" placeholder="PAN / VAT" className={inputClass} />
+                </div>
+              </ActionForm>
+            </div>
+          </details>
+
           <ActionForm action={createPurchaseAction} submitLabel="Post purchase" pendingLabel="Posting…">
             <input type="hidden" name="businessId" value={businessId} />
             <div className="grid gap-2.5 sm:grid-cols-2">
