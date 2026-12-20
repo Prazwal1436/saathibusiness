@@ -139,6 +139,7 @@ async function BusinessShell({
       backHref="/business"
       backLabel={translate(locale, "All businesses")}
       dateLabel={formatDualDate(now)}
+      collapsible
       localeSwitcher={
         <form
           action={setLocaleAction}
