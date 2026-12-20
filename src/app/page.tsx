@@ -171,7 +171,7 @@ export default function Home() {
               </Reveal>
 
               <Reveal delay={60}>
-                <h1 className="mt-6 text-[clamp(2.9rem,7vw,4.9rem)] font-extrabold leading-[0.98] tracking-[-0.05em] text-ink-950">
+                <h1 className="mt-6 text-[clamp(2.5rem,7vw,4.9rem)] font-extrabold leading-[0.98] tracking-[-0.05em] text-ink-950">
                   Enter once.
                   <br />
                   Run{" "}
@@ -315,8 +315,9 @@ export default function Home() {
                 ].map((item, index) => (
                   <div
                     key={item.label}
-                    className="flex items-center gap-3 rounded-xl border border-dashed border-sand-300 bg-white/50 px-3.5 py-2.5"
-                    style={{ marginLeft: `${index * 14}px` }}
+                    className={`flex items-center gap-3 rounded-xl border border-dashed border-sand-300 bg-white/50 px-3.5 py-2.5 ${
+                      ["", "sm:ml-3.5", "sm:ml-7", "sm:ml-10"][index] ?? ""
+                    }`}
                   >
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-sand-200/70 text-ink-500">
                       <Icon name={item.icon} size={14} />
@@ -952,7 +953,7 @@ export default function Home() {
               </Reveal>
 
               <div className="relative">
-                <div aria-hidden="true" className="absolute bottom-6 left-[19px] top-6 w-px bg-gradient-to-b from-brand-300 via-line to-transparent sm:left-[23px]" />
+                <div aria-hidden="true" className="absolute bottom-6 left-9 top-6 w-px bg-gradient-to-b from-brand-300 via-line to-transparent sm:left-11" />
                 <div className="space-y-3">
                   {[
                     { step: "01", title: "Set up your business", body: "Legal name, PAN/VAT status, fiscal year, branches and tax periods. Invite your accountant and choose a cutover date.", icon: "store" as const, time: "Day 1" },

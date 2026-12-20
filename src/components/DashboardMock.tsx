@@ -70,14 +70,14 @@ export function DashboardMock() {
       <div className="relative rounded-[26px] border border-ink-900/10 bg-white/80 p-1.5 shadow-lift backdrop-blur">
         <div className="overflow-hidden rounded-[20px] border border-line bg-[#f7f8f4]">
           <div className="flex items-center gap-3 border-b border-line bg-white px-4 py-2.5">
-            <div className="flex gap-1.5" aria-hidden="true">
+            <div className="hidden gap-1.5 sm:flex" aria-hidden="true">
               <span className="h-2 w-2 rounded-full bg-[#e7b2a8]" />
               <span className="h-2 w-2 rounded-full bg-[#ecd39a]" />
               <span className="h-2 w-2 rounded-full bg-[#a8d8bb]" />
             </div>
-            <div className="mx-auto flex items-center gap-1.5 rounded-md bg-sand-100 px-3 py-1 text-[9px] font-semibold text-ink-500">
-              <Icon name="lock" size={9} />
-              app.saathibusiness.com
+            <div className="mx-auto flex min-w-0 items-center gap-1.5 rounded-md bg-sand-100 px-3 py-1 text-[9px] font-semibold text-ink-500">
+              <Icon name="lock" size={9} className="shrink-0" />
+              <span className="truncate">app.saathibusiness.com</span>
             </div>
             <div className="flex items-center gap-2 text-ink-400" aria-hidden="true">
               <Icon name="search" size={12} />

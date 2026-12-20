@@ -1,7 +1,7 @@
 import "server-only";
 
 import { createHash, randomBytes } from "node:crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { cache } from "react";
 import { collections } from "@/lib/collections";
 import { SESSION_COOKIE, SESSION_TTL_DAYS } from "@/lib/env";
@@ -59,15 +59,37 @@ export async function destroySession(): Promise<void> {
   const cookieStore = await cookies();
   const token = cookieStore.get(SESSION_COOKIE)?.value;
   if (token) {
-    const { sessions } = await collections();
-    await sessions.deleteOne({ tokenHash: hashToken(token) });
+    await destroySessionToken(token);
   }
   cookieStore.delete(SESSION_COOKIE);
 }
 
-export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
+/** Revokes one session token (used by cookie and bearer-token clients). */
+export async function destroySessionToken(token: string): Promise<void> {
+  const { sessions } = await collections();
+  await sessions.deleteOne({ tokenHash: hashToken(token) });
+}
+
+/**
+ * The session token for this request: the web cookie first, then a bearer
+ * token so native and API clients can authenticate without cookies.
+ */
+async function requestSessionToken(): Promise<string | null> {
   const cookieStore = await cookies();
-  const token = cookieStore.get(SESSION_COOKIE)?.value;
+  const cookieToken = cookieStore.get(SESSION_COOKIE)?.value;
+  if (cookieToken) return cookieToken;
+
+  const headerStore = await headers();
+  const authorization = headerStore.get("authorization") ?? "";
+  if (authorization.toLowerCase().startsWith("bearer ")) {
+    const token = authorization.slice(7).trim();
+    return token || null;
+  }
+  return null;
+}
+
+export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
+  const token = await requestSessionToken();
   if (!token) return null;
 
   const { sessions, users } = await collections();
